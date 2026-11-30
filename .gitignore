@@ -1,0 +1,6 @@
+node_modules/
+dist/
+
+.autodoc-cache.json
+
+/DOCS.md
